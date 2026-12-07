@@ -321,7 +321,7 @@
         "url": "https://github.com/awslabs/agent-plugins.git",
         "path": "plugins/aws-amplify",
         "ref": "main",
-        "sha": "c65ee436b0db77bb75d380aef6fbdc9b114edf2a"
+        "sha": "2c504df556df2a32a940dc3db7fa4e45e1630660"
       },
       "homepage": "https://github.com/awslabs/agent-plugins"
     },
